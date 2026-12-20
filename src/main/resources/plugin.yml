@@ -1,0 +1,17 @@
+
+name: ASDRCore
+version: 1.0.0
+main: me.asdr.core.ASDRCore
+api-version: '1.21'
+author: ASDR
+description: Advanced ASDR SMP Core Plugin
+
+commands:
+  asdr:
+    description: ASDRCore main command
+    usage: /asdr
+
+permissions:
+  asdr.admin:
+    description: Access to ASDRCore admin commands
+    default: op
